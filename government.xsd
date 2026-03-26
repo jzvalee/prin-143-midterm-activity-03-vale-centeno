@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema"
+           targetNamespace="https://www.example.com"
+           xmlns="https://www.example.com"
+           elementFormDefault="qualified">
+
+    <xs:element name="government">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element name="birth" type="xs:string"/>
+                <xs:element name="expiration" type="xs:string"/>
+                <xs:element name="name" type="xs:string"/>
+                <xs:element name="nationality" type="xs:string"/>
+                <xs:element name="number" type="xs:string"/>
+            </xs:sequence>
+        </xs:complexType>
+    </xs:element>
+
+</xs:schema>
